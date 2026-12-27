@@ -126,3 +126,27 @@ address { font-style: normal; }
 .snimek { margin: 1.25rem 0 2rem; }
 .snimek img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 10px 30px rgba(31, 36, 66, .16); }
 .snimek figcaption { margin-top: .7rem; }
+.pripr { background: #fff3c4; border-radius: 14px; padding: 1rem 1.2rem; }
+.castky { list-style: none; margin: .6rem 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .8rem; }
+.castky li { margin: 0; }
+.castky li > * { display: block; height: 100%; background: var(--papir); border-radius: 16px; padding: 1rem 1.1rem; color: inherit; text-decoration: none; box-shadow: 0 4px 16px rgba(31, 36, 66, .1); }
+.castky a { border: 2px solid var(--tyrkys); }
+.castky strong { display: block; font-size: 1.35rem; line-height: 1.3; }
+.castky span { color: var(--tise); }
+.stav { background: var(--papir); border-radius: 16px; padding: 1rem 1.2rem; box-shadow: 0 4px 16px rgba(31, 36, 66, .1); }
+.stav p { margin: 0; }
+.stav progress { display: block; width: 100%; height: 16px; margin: .6rem 0; appearance: none; -webkit-appearance: none; border: 0; border-radius: 8px; background: #dfe3ee; overflow: hidden; }
+.stav progress::-webkit-progress-bar { background: #dfe3ee; }
+.stav progress::-webkit-progress-value { background: var(--tyrkys-tm); }
+.stav progress::-moz-progress-bar { background: var(--tyrkys-tm); }
+table { width: 100%; border-collapse: collapse; margin: 1.5rem 0 1rem; }
+caption { text-align: left; font-weight: 750; margin-bottom: .4rem; }
+th, td { text-align: left; padding: .65rem 0; border-top: 1px solid var(--linka); vertical-align: top; font-weight: 400; }
+td { text-align: right; white-space: nowrap; padding-left: 1rem; }
+th small { display: block; color: var(--tise); font-size: .88em; }
+.celkem th, .celkem td { font-weight: 750; border-top: 2px solid var(--noc); }
+table { background: none; box-shadow: none; }
+caption { display: block; width: auto; }
+th[scope=row] { font-weight: 650; }
+th small { font-weight: 400; }
+@media (max-width: 34rem) { tr { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--linka); padding: 0; } tr.celkem { border-top: 2px solid var(--noc); } th, td, .celkem th, .celkem td { border: 0; width: auto; display: block; } caption { padding: 0; } }
