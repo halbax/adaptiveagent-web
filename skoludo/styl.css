@@ -150,3 +150,5 @@ caption { display: block; width: auto; }
 th[scope=row] { font-weight: 650; }
 th small { font-weight: 400; }
 @media (max-width: 34rem) { tr { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--linka); padding: 0; } tr.celkem { border-top: 2px solid var(--noc); } th, td, .celkem th, .celkem td { border: 0; width: auto; display: block; } caption { padding: 0; } }
+.kostka > p { margin: 0 0 1rem; } .kostka > p:last-child { margin: 0; }
+.dal { display: inline-block; background: var(--svetlo); color: var(--noc); font-weight: 750; text-decoration: none; border-radius: 14px; padding: .8rem 1.4rem; }
